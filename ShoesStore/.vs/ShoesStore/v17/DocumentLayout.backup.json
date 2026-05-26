@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|c:\\users\\4739302\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0431\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0430. \u0440\\shoesstore\\shoesstore\\pages\\ordersadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\ordersadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|c:\\users\\4739302\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0431\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0430. \u0440\\shoesstore\\shoesstore\\pages\\ordersadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\ordersadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|c:\\users\\4739302\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0431\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0430. \u0440\\shoesstore\\shoesstore\\pages\\addproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\addproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|c:\\users\\4739302\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0431\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0430. \u0440\\shoesstore\\shoesstore\\pages\\addorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\addorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|c:\\users\\4739302\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0431\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0430. \u0440\\shoesstore\\shoesstore\\pages\\addorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\addorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|c:\\users\\4739302\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0431\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0430. \u0440\\shoesstore\\shoesstore\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\shoesstore\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|c:\\users\\4739302\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0431\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0430. \u0440\\shoesstore\\shoesstore\\pages\\addproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2A287F2-A028-4111-BC43-1B12055FBF7C}|ShoesStore\\ShoesStore.csproj|solutionrelative:shoesstore\\pages\\addproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 265,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pages\\AddOrderPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddOrderPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\AddOrderPage.xaml.cs",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddOrderPage.xaml.cs",
+              "RelativeToolTip": "ShoesStore\\Pages\\AddOrderPage.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAvwFsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T22:20:04.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddOrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddOrderPage.xaml",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\AddOrderPage.xaml",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddOrderPage.xaml",
+              "RelativeToolTip": "ShoesStore\\Pages\\AddOrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T21:01:30.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pages\\OrdersAdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\OrdersAdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\OrdersAdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\OrdersAdminPage.xaml.cs",
+              "RelativeToolTip": "ShoesStore\\Pages\\OrdersAdminPage.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAWwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T21:27:26.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersAdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\OrdersAdminPage.xaml",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\OrdersAdminPage.xaml",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\OrdersAdminPage.xaml",
+              "RelativeToolTip": "ShoesStore\\Pages\\OrdersAdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T21:00:41.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddProduct.xaml",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddProduct.xaml",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\AddProduct.xaml",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddProduct.xaml",
+              "RelativeToolTip": "ShoesStore\\Pages\\AddProduct.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T14:18:07.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddProduct.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddProduct.xaml.cs",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\AddProduct.xaml.cs",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AddProduct.xaml.cs",
+              "RelativeToolTip": "ShoesStore\\Pages\\AddProduct.xaml.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAgwHcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:10:48.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\AdminPage.xaml",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "ShoesStore\\Pages\\AdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T15:48:42.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoesStore\\Pages\\AdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\4739302\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0411\u0430\u0439\u0441\u0443\u0440\u0438\u043D\u0430 \u0410. \u0420\\ShoesStore\\ShoesStore\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "ShoesStore\\Pages\\AdminPage.xaml.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAADwv7gAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:15:35.666Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
